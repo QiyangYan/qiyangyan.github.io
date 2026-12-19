@@ -52,3 +52,14 @@
 #publications #dexhot .project-image .research-video{width:80%}
 
 .highlight-project-link{display:block;cursor:pointer}.highlight-project-link:hover{text-decoration:none}.highlight-project-link:hover h3{text-decoration:underline;text-underline-offset:4px}.highlight-project-link .research-video{pointer-events:none}
+
+#publications #vf-ihm .project-image .research-video{max-height:208px}
+@media(max-width:620px){#publications #vf-ihm .project-image .research-video{max-height:224px}}
+
+#publications #twinaligner .project-image .research-video{
+  aspect-ratio: 19 / 13;
+  object-fit: cover;
+  object-position: 32% center;
+  max-height: none;
+  max-width: 390px;
+}
